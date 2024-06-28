@@ -20,7 +20,7 @@ The following files are included in this repository to support the Customer Loan
 
 ## Getting Started
 ### Prerequisites
-****Microsoft Excel: ****Ensure you have Excel installed on your system.
+****Microsoft Excel:**** Ensure you have Excel installed on your system.
 
 ### Installation
 Clone the Repository using terminal:
@@ -32,6 +32,6 @@ Clone the Repository using terminal:
 * Open Loan_Default_Dashboard.xlsx in Excel.
 
 ### Usage
-* **Load Data: **Import your loan data into the Sample_Data.xlsx file or replace it with your data file.
-* **Refresh Dashboard: **Use Excel's data refresh functions to update the dashboard with your data.
+* **Load Data:** Import your loan data into the Sample_Data.xlsx file or replace it with your data file.
+* **Refresh Dashboard:** Use Excel's data refresh functions to update the dashboard with your data.
 * **Analyze Metrics:** Utilize the dashboard to monitor key metrics and gain actionable insights.
