@@ -1,4 +1,3 @@
-# Customer Loan Default Dashboard
 
 ## Project Overview
 Customer Loan Default Dashboard is a dynamic Excel-based project designed to track and analyze loan default rate metrics for effective risk management. This project aims to provide actionable insights to potentially reduce default rates by 15% and high-risk loan approval rates by 25%.
